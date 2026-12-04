@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-I help founders build Agentic AI and Quantitative Trading systems.
+We build cutting-edge software for consumers and businesses. Our goal for consumer software is to help our users enjoy life and be healthy and efficient. Our goal for enterprise software is to automate 80%+ of each major business division.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sentaient.ai) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sentAIent) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@sentAIent) 
